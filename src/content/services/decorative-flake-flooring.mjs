@@ -16,6 +16,16 @@ export default {
 That makes flake the most requested finish we install in Flagstaff garages and mudrooms. It is also more versatile than people assume. Change the chip size, the color blend and how densely the chips are spread, and the same system can look rugged and outdoorsy or refined enough for a finished basement.`,
   blocks: [
     {
+      kind: 'compare',
+      id: 'before-after',
+      heading: "Before and after: what a flake finish does to bare concrete",
+      toc: 'Before and after',
+      before: 'baPineBefore',
+      after: 'baPineAfter',
+      body: "Flake changes the look of concrete more than any other finish we install. Slide the handle, or use your arrow keys, to compare a plain gray slab with a full-broadcast gray flake blend under a clear topcoat. The base color disappears beneath the chips, the surface picks up a fine texture, and joints and old stains stop drawing the eye.",
+      note: "This comparison is a digital rendering, shown on a driveway slab to illustrate the look of the finish. It is not a photo of a completed project. For exposed Flagstaff driveways we usually recommend a penetrating sealer instead of a coating; see [patio and exterior concrete](/patio-concrete-coatings/).",
+    },
+    {
       kind: 'split',
       heading: 'How a flake floor is put together',
       toc: 'How it works',

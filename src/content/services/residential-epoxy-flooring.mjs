@@ -16,6 +16,16 @@ export default {
 Coating those floors gives you a surface that can be hosed, mopped or wiped without worry. No carpet to stain, no grout to scrub, no laminate edges swelling from melted snow. Inside the house, though, the standards go up: the finish has to look right, feel good underfoot and not trap moisture. Here is how we approach interior floors in Flagstaff.`,
   blocks: [
     {
+      kind: 'compare',
+      id: 'before-after',
+      heading: "Before and after: plain slab to finished surface",
+      toc: 'Before and after',
+      before: 'baLaneBefore',
+      after: 'baLaneAfter',
+      body: "Most of the concrete around a home starts out the same way: flat gray, a little stained and easy to overlook. Move the handle, or use your arrow keys, to compare an untreated slab with a coated one in a mid-gray flake. Indoors the change is the same as it is here: even color, a sealed surface that wipes clean, and a floor that looks like part of the house.",
+      note: "The coated view is a rendering made to show the finish, pictured on a driveway for scale. It is not one of our completed jobs. Garages, basements and mudrooms are where we install this system in Flagstaff; exposed driveways are generally better served by a sealer.",
+    },
+    {
       kind: 'uses',
       heading: 'Rooms that benefit most',
       toc: 'Where it works',

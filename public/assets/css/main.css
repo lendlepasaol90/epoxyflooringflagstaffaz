@@ -547,3 +547,27 @@ main *:has(table) { min-width: 0; }
 .find-us { text-align: center; }
 .find-us h2 { margin-bottom: 1.25rem; }
 .find-us__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem; }
+
+/* Before & after comparison slider (service pages) */
+.cmp .ba { margin-top: 1.6rem; }
+.ba { position: relative; aspect-ratio: var(--ar, 16 / 9); width: 100%; border-radius: var(--r-l); overflow: hidden; background: var(--sage); box-shadow: var(--shadow); cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.ba__layer { position: absolute; inset: 0; margin: 0; }
+.ba__layer img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+.ba__layer--before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.ba__tag { position: absolute; top: 16px; padding: 0.45rem 0.85rem; border-radius: 999px; background: rgba(31, 49, 39, 0.86); color: #fff; font: 600 0.74rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; }
+.ba__tag--before { left: 16px; }
+.ba__tag--after { right: 16px; background: var(--aspen); color: #fff; }
+.ba__handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18); pointer-events: none; }
+.ba__handle i { position: absolute; top: 50%; left: 50%; width: 50px; height: 50px; margin: -25px 0 0 -25px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b2f2b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 7-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center / 24px no-repeat; box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.5), 0 0 0 3px var(--aspen); transition: transform 0.3s var(--ease); }
+.ba:hover .ba__handle i, .ba.is-dragging .ba__handle i { transform: scale(1.08); }
+.ba__range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.ba:has(.ba__range:focus-visible) { outline: 2px solid var(--aspen); outline-offset: 4px; }
+.ba__fine { margin: 1rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+@media (max-width: 640px) {
+  .ba { aspect-ratio: 4 / 3; border-radius: var(--r); }
+  .ba__handle i { width: 44px; height: 44px; margin: -22px 0 0 -22px; }
+  .ba__tag { top: 10px; padding: 0.38rem 0.65rem; font-size: 0.68rem; }
+  .ba__tag--before { left: 10px; }
+  .ba__tag--after { right: 10px; }
+}
+@media print { .ba__handle, .ba__range { display: none; } }
