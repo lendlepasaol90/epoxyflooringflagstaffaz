@@ -16,6 +16,16 @@ export default {
 Polyaspartic coatings change the math. They are a type of aliphatic polyurea designed to cure quickly and at lower temperatures, and they hold their color under strong sunlight. For Flagstaff homeowners, that means more flexible scheduling, less time without the garage, and a topcoat that does not fade where the sun comes through the door. Here is how they work and where we use them.`,
   blocks: [
     {
+      kind: 'compare',
+      id: 'before-after',
+      heading: "Before and after: a clear polyaspartic topcoat over flake",
+      toc: 'Before and after',
+      before: 'baAutumnBefore',
+      after: 'baAutumnAfter',
+      body: "The polyaspartic topcoat is the layer that gives a flake floor its depth and its wet-look gloss. Drag the handle, or use your arrow keys, to see weathered concrete next to the same slab with a gray flake broadcast sealed under clear polyaspartic. It is also the layer that stands up to high-elevation sun, so the color you pick is the color that stays.",
+      note: "Illustration only: the coated side is a computer-generated rendering on a driveway slab, not a photograph of our work. Driveways here that see plows and deicer are normally better off with a penetrating sealer; this finish belongs in garages, shops and covered concrete.",
+    },
+    {
       kind: 'split',
       heading: 'Why cure temperature matters so much here',
       toc: 'Cold-weather curing',

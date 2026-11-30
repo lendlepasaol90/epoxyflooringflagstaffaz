@@ -53,6 +53,12 @@ export const site = {
 
 // Licensed Envato Elements photography, self-hosted as WebP in src/assets/img (key-<width>.webp).
 export const images = {
+  baLaneBefore: { file: 'baLaneBefore', w: 1600, h: 877, widths: [480, 800, 1200, 1600], alt: "Long plain concrete driveway running between a hedge and a mown lawn" },
+  baLaneAfter: { file: 'baLaneAfter', w: 1600, h: 877, widths: [480, 800, 1200, 1600], alt: "Rendering of the same driveway finished in a mid-gray flake coating" },
+  baAutumnBefore: { file: 'baAutumnBefore', w: 1200, h: 845, widths: [480, 800, 1200], alt: "Weathered concrete driveway with a hairline crack in front of a three-car garage in autumn" },
+  baAutumnAfter: { file: 'baAutumnAfter', w: 1200, h: 845, widths: [480, 800, 1200], alt: "Rendering of the same driveway with gray flake sealed under a glossy polyaspartic topcoat" },
+  baPineBefore: { file: 'baPineBefore', w: 1600, h: 800, widths: [480, 800, 1200, 1600], alt: "Bare concrete driveway beside a tall pine, leading to a detached garage, before coating" },
+  baPineAfter: { file: 'baPineAfter', w: 1600, h: 800, widths: [480, 800, 1200, 1600], alt: "Rendering of the same driveway with a gray decorative flake coating and clear glossy topcoat" },
   peaks: { file: 'peaks', group: 'scene', w: 1600, h: 1200, widths: [480, 800, 1200, 1600], alt: "Snow-capped peak framed by tall pines along a forest road" },
   snowPeak: { file: 'snowPeak', group: 'scene', w: 1600, h: 837, widths: [480, 800, 1200, 1600], alt: "Snow-covered mountain rising above a dense pine forest" },
   snowRoad: { file: 'snowRoad', group: 'scene', w: 1600, h: 1200, widths: [480, 800, 1200, 1600], alt: "Snow-laden pine trees lining a winding winter road" },

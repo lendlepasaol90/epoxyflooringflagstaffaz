@@ -1,4 +1,4 @@
-import { site } from '../site.mjs';
+import { site, images } from '../site.mjs';
 import { esc, md, inline, img, abs } from '../lib/html.mjs';
 import { layout, crumbs } from './layout.mjs';
 import { leadForm, phoneLink } from './parts.mjs';
@@ -25,6 +25,17 @@ function block(b) {
     case 'steps':
       return `<section class="blk" aria-labelledby="${id}"><div class="rv">${h}${md(b.body || '')}</div>
   <ol class="tl-sm">${b.items.map((s) => `<li class="rv"><div><h3>${esc(s.name)}</h3><p>${inline(s.body)}</p></div></li>`).join('')}</ol></section>`;
+    case 'compare': {
+      const im = images[b.before];
+      return `<section class="blk cmp" aria-labelledby="${id}"><div class="rv">${h}${md(b.body)}</div>
+  <div class="ba rv" data-ba style="--pos:50%;--ar:${im.w} / ${im.h}">
+    <figure class="ba__layer">${img(b.after, { keep: true, sizes: '(max-width: 860px) 92vw, 780px', widths: [480, 800, 1200, 1600] })}<figcaption class="ba__tag ba__tag--after" aria-hidden="true">After</figcaption></figure>
+    <figure class="ba__layer ba__layer--before">${img(b.before, { keep: true, sizes: '(max-width: 860px) 92vw, 780px', widths: [480, 800, 1200, 1600] })}<figcaption class="ba__tag ba__tag--before" aria-hidden="true">Before</figcaption></figure>
+    <span class="ba__handle" aria-hidden="true"><i></i></span>
+    <input class="ba__range" type="range" min="0" max="100" step="1" value="50" aria-label="Before and after comparison: move left to see more of the coated concrete, right to see more of the bare concrete" data-ba-range>
+  </div>
+  ${b.note ? `<p class="ba__fine rv">${inline(b.note)}</p>` : ''}</section>`;
+    }
     case 'callout':
       return `<section class="blk aside-note rv" aria-labelledby="${id}">${h}${md(b.body)}</section>`;
     case 'local':
