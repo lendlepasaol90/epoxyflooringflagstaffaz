@@ -23,7 +23,11 @@ export const site = {
   phoneVerified: true,
   email: 'info@epoxyflooringflagstaffaz.com',
 
-  map: { query: "1425 W Forest Meadows St #339, Flagstaff, AZ 86001", lat: 35.188, lng: -111.664, zoom: 13 },
+  map: {
+    query: "1425 W Forest Meadows St #339, Flagstaff, AZ 86001", lat: 35.188, lng: -111.664, zoom: 13,
+    // Google Maps "Share → Embed a map" URL for the Flagstaff Epoxy Flooring listing (used in the footer)
+    embed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d104350.3528564647!2d-111.61303355!3d35.18283545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87851ea191044ba5%3A0xa6e6bfb39bb2c178!2sFlagstaff%20Epoxy%20Flooring!5e0!3m2!1sen!2sus!4v1796973312196!5m2!1sen!2sus',
+  },
 
   serviceAreas: [
     { name: 'Flagstaff', note: 'Every neighborhood, from Cheshire and Continental to Sunnyside and Southside.' },

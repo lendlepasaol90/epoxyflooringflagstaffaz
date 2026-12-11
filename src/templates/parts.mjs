@@ -94,7 +94,7 @@ export function header(current = '') {
 
 export function footer() {
   const m = site.map;
-  const src = `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${m.query}`)}&z=${m.zoom}&output=embed`;
+  const src = m.embed || `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${m.query}`)}&z=${m.zoom}&output=embed`;
   return `<footer class="ftr">
   <svg class="ftr__topo" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C200 60 320 140 520 90 S860 30 1200 80" /><path d="M0 140 C220 90 340 160 540 115 S880 60 1200 105" /><path d="M0 100 C180 40 300 120 500 65 S840 0 1200 55" /></svg>
   <div class="wrap ftr__grid">
@@ -114,7 +114,7 @@ export function footer() {
     </div>
     <div class="ftr__map">
       <p class="ftr__h">Serving Flagstaff and nearby</p>
-      <div class="ftr__frame"><iframe title="Map of Flagstaff, Arizona" src="${src}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="ftr__frame"><iframe title="Flagstaff Epoxy Flooring on Google Maps" src="${src}" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
     </div>
   </div>
   <div class="wrap ftr__base"><p>© <span data-year>2026</span> ${esc(site.name)}</p><p><a href="/sitemap.xml">Sitemap</a></p></div>
